@@ -1,50 +1,107 @@
-<h1 align="center"> Matlaba Tshepiso Clayton Machaka</h1>
+<h1 align="center">Matlaba Tshepiso Clayton Machaka</h1>
 
 <p align="center">
-  <b> Azure Operations Engineer | FinOps & Cloud Governance | IaC & Automation |  </b>
-  <br/><br/>
+  <b>Azure Operations Engineer | Landing Zones & Governance | IaC & Automation | FinOps</b>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/matlaba-machaka-3aa575389/"><img src="https://img.shields.io/badge/LinkedIn-Matlaba_Machaka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Johannesburg,_ZA-232F3E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open_to-Connecting-2EA043?style=for-the-badge" />
+</p>
+
+---
 
 ## 👋 About Me
 
-I am a **Cloud Operations Engineer** focused on building resilient, highly available, and cost-optimized multi-cloud platforms. While Microsoft Azure is my primary environment, I design infrastructure with an agnostic, automated mindset—treating underlying cloud environments as software utilities.
+I'm an **Azure Operations Engineer** focused on building secure, reliable, and cost-optimized cloud environments. Azure is my primary platform, and I treat infrastructure as software: version-controlled, automated, and monitored.
 
-My core competence lies in scaling operations through **Infrastructure as Code (IaC)**, implementing enterprise-grade **Cloud Governance (FinOps)**, and building repeatable automation workflows that minimize human error.
+My work centers on **Infrastructure as Code**, **cloud governance**, and **repeatable automation** that reduces manual effort and human error.
 
-- ⚙️ **Operational Philosophy:** If it needs to be executed twice, automate it. If it is deployed, monitor its behavior.
-- 🎯 **Career Trajectory:** Transitioning hands-on infrastructure operations into automated Systems/Site Reliability Engineering (SRE) and Solutions Architecture.
+- 🎯 **Direction:** Growing from hands-on cloud operations into platform engineering, SRE, and solutions architecture.
+- 📚 **Currently learning:** Azure networking (AZ-700), cloud security (SC-500), and GitOps on AKS
+- 🧪 **Always:** building small labs, breaking them on purpose, and documenting the fixes
+
+---
+
+## 📌 Featured Projects
+
+### 🏛️ [governance-platform](https://github.com/Matlaba-Machaka/governance-platform)
+Azure Landing Zone with automated hub-and-spoke networking, custom Azure Policy guardrails, and DevSecOps linting, deployed through GitHub Actions with OIDC authentication.
+
+`Terraform` `Azure Policy` `Hub & Spoke` `GitHub Actions` `DevSecOps`
+
+### 🔄 Zero-Secrets GitOps Pipeline on AKS
+A GitOps delivery loop where GitHub Actions authenticates to Azure via OIDC (no stored Azure credentials), pushes images to ACR, and ArgoCD keeps an AKS cluster reconciled to Git, including automatic drift healing.
+
+**Repos:** [app-source-repo](https://github.com/Matlaba-Machaka/app-source-repo) · [gitops-manifests-repo](https://github.com/Matlaba-Machaka/gitops-manifests-repo)
+
+`AKS` `ArgoCD` `OIDC` `ACR` `Kustomize` `GitHub Actions`
+
+
+### 💡 What I Learned Building These
+
+- **governance-platform:** how policy guardrails and hub-and-spoke networking fit together, and why governance should be code rather than a manual checklist
+- **GitOps pipeline:** why OIDC beats stored secrets, how drift healing works, and where "zero secrets" still needs careful thought (such as write-back authentication to the manifests repo)
+
+---
+
+## 🌱 How I Learn
+
+I learn by building, breaking, and fixing real things, then writing down what I found.
+
+1. **Build:** deploy it with code, not clicks
+2. **Break:** change a setting, remove a route, lock myself out, and see what fails
+3. **Fix:** troubleshoot with logs and KQL until I understand why
+4. **Document:** turn what I learned into notes, READMEs, and repeatable automation
+
+### 📈 Learning Roadmap
+
+| Area | Status | Focus |
+|---|---|---|
+| Azure Administration (AZ-104) | ✅ Certified | Core Azure operations |
+| Azure Solutions Architecture (AZ-305) | ✅ Certified | Design and architecture decisions |
+| Azure Networking (AZ-700) | 🔄 In progress | Hybrid connectivity, Private Link, DNS |
+| Cloud Security (SC-500) | 🔄 In progress | Securing and governing cloud workloads |
+| CI/CD & GitOps | 🔄 In progress | GitHub Actions, ArgoCD, OIDC |
+| Kubernetes on AKS | 🔜 Next | Workload Identity, policy, image scanning |
+
 
 ---
 
 ## 🛠️ Technical Ecosystem
 
-### ☁️ Cloud Providers & Platforms
+### ☁️ Azure Platform
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Learning-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logote)
-![AWS](https://img.shields.io/badge/AWS-Learning_Path-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-*(Learning Path)*
+- **Architecture:** Landing Zones, hub-and-spoke topology, resource organization, multi-tenant design
+- **Identity & Governance:** Microsoft Entra ID, Azure RBAC, GDAP, Azure Policy
+- **Networking:** VNets, VPN Gateways, Private Endpoints, DNS, NSGs
+- **Containers:** AKS, ACR, ArgoCD
+- **FinOps:** Cost Analysis, budgets and alerts, resource optimization, spending guardrails
 
-* **Architecture & Design:** Azure Landing Zones, Enterprise Scale Topology, Resource Organization, Multi-Tenant Design.
-* **Identity & Governance:** Microsoft Entra ID (Azure AD), Azure RBAC, GDAP, Azure Policy enforcement.
-* **FinOps & Cost Management:** Cost Analysis, Resource Optimization, Lifecycle Management, Spending Guardrails.
+### ⚙️ Automation & Infrastructure as Code
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### ⚙️ Automation & Infrastructure as Code (IaC)
-
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=oColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoPython)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoite)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoeclarative)
-* **Infrastructure:** HashiCorp Terraform configuration, Bicep, ARM Templates.
-* **Workflow Automation:** CI/CD Engineering, GitHub Actions pipelines, Runbooks, Shell script orchestration.
+- **Infrastructure:** Terraform, Bicep, ARM templates
+- **Workflows:** CI/CD with GitHub Actions, OIDC authentication, runbooks, shell scripting
 
 ### 📊 Observability & Reliability
+![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-008272?style=for-the-badge&logo=microsoft&logoColor=white)
 
-![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColorytics)
-![Log Analytics](https://img.shields.io/badge/Log_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=s://img.shields.io/badge/KQL-008272?or-the-badge&logo=microsoft&logoColor=white)
-
-* **Telemetry Analytics:** Azure Monitor, Log Analytics, Kusto Query Language (KQL).
-* **Incident Response:** Root Cause Analysis (RCA), Performance Triage, Log Aggregation, Anomaly Investigation.
-
----
-
+- **Telemetry:** Azure Monitor, Log Analytics, Application Insights, KQL
+- **Incident response:** Root cause analysis, performance triage, log analysis
 
 ---
+
+## 📫 Let's Connect
+
+I'm always happy to talk cloud engineering, platform work, and Azure with fellow engineers, architects, and hiring teams.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matlaba-machaka-3aa575389/)
