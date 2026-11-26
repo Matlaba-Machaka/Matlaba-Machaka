@@ -46,15 +46,6 @@ A GitOps delivery loop where GitHub Actions authenticates to Azure via OIDC (no 
 
 ---
 
-## 🌱 How I Learn
-
-I learn by building, breaking, and fixing real things, then writing down what I found.
-
-1. **Build:** deploy it with code, not clicks
-2. **Break:** change a setting, remove a route, lock myself out, and see what fails
-3. **Fix:** troubleshoot with logs and KQL until I understand why
-4. **Document:** turn what I learned into notes, READMEs, and repeatable automation
-
 ### 📈 Learning Roadmap
 
 | Area | Status | Focus |
